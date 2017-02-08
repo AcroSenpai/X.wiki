@@ -3,6 +3,7 @@ Para poder utilizarlas debemos ir al modelo y crear una función.
 Por ejemplo:
 
 ´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´
+
 function get_stories()
 {
 	$this->query('Select * From stories');
@@ -18,6 +19,7 @@ function get_stories()
         }
 	return $result;
 		}
+
 ´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´
 
 En esta función, llamamos a la función query, donde le pasamos la consulta. Luego llamamos a la función execute, que ejecuta la consulta. Después, preguntamos si la ejecución ha fallado y dependiendo de la respuesta, retornamos usando la función resultset, que devuelve los valores de la consulta, o null.
