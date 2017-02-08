@@ -5,19 +5,33 @@ Por ejemplo:
 ´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´
 
 function get_stories()
+
 {
+
 	$this->query('Select * From stories');
+
         $this->execute();
+
 	$res=$this->execute();
+
 	if($res)
+
         {
-		$result=$this->resultset();							
+
+		$result=$this->resultset();	
+						
 	}
+
         else 
+
         {
+
                 $result=null;
+
         }
+
 	return $result;
+
 		}
 
 ´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´´
